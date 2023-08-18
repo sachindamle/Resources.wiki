@@ -1,5 +1,5 @@
 ## Introduction
-There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBusa4CI&list=PL_AKIMJc4roUIwMsWnA9WPFJdCRfNUWHP&index=24)
+There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBusa4CI&list=PL_AKIMJc4roUIwMsWnA9WPFJdCRfNUWHP&index=24) and [slides](https://github.com/boostcon/cppnow_presentations_2023/blob/main/cppnow_slides/Fedor_Pikus_-_NUMA.pdf)
 
 ## Important Slides
 
