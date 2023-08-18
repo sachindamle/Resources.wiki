@@ -1,0 +1,22 @@
+## Introduction
+There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBusa4CI&list=PL_AKIMJc4roUIwMsWnA9WPFJdCRfNUWHP&index=24)
+
+## Important Slides
+
+![NUMA](https://github.com/sachindamle/Resources/assets/2812896/e53d7c49-f9d1-42fc-8f7e-6c3db468fc4f)
+
+![membanwidth](https://github.com/sachindamle/Resources/assets/2812896/01ffa803-fdfc-44fd-8853-8f19212252b9)
+
+![membanwidth-crossnode](https://github.com/sachindamle/Resources/assets/2812896/34e16903-5670-47a4-89ca-6adfc7f92a7b)
+
+![InNodetoCrossNodeRtio](https://github.com/sachindamle/Resources/assets/2812896/4b8a5c6c-3796-47f8-b1dd-a6b680bd0d4b)
+
+![InNodetoCrossNodeRtioNewNuma](https://github.com/sachindamle/Resources/assets/2812896/01442e40-fbc3-4da8-a95d-d5001bf0ecd9)
+
+![MemTHruputNUMA-RandomAccess](https://github.com/sachindamle/Resources/assets/2812896/74dbfdcc-dd08-46ad-948e-89981a7bc349)
+
+![NUMAPerfImplications](https://github.com/sachindamle/Resources/assets/2812896/5cbffdd8-8f83-4112-a5d7-5635a20c3443)
+
+![practicalmembandwidthnuma](https://github.com/sachindamle/Resources/assets/2812896/16b8d450-73b8-4378-86d6-7c8dbe122fa9)
+
+![weird](https://github.com/sachindamle/Resources/assets/2812896/502067f9-da52-4865-b665-0a9091cdf744)
