@@ -1,6 +1,9 @@
 ## Introduction
 There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBusa4CI&list=PL_AKIMJc4roUIwMsWnA9WPFJdCRfNUWHP&index=24) and [slides](https://github.com/boostcon/cppnow_presentations_2023/blob/main/cppnow_slides/Fedor_Pikus_-_NUMA.pdf)
 
+## Entire Deck
+[Fedor_Pikus_-_NUMA.pdf](https://github.com/sachindamle/Resources/files/12379707/Fedor_Pikus_-_NUMA.pdf)
+
 ## Important Slides
 
 ![NUMA](https://github.com/sachindamle/Resources/assets/2812896/e53d7c49-f9d1-42fc-8f7e-6c3db468fc4f)
