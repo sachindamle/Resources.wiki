@@ -22,3 +22,9 @@ There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBu
 ![weird](https://github.com/sachindamle/Resources/assets/2812896/502067f9-da52-4865-b665-0a9091cdf744)
 
 ![FindIfNUMAProblems](https://github.com/sachindamle/Resources/assets/2812896/786fc596-7d98-472e-a8b3-b56d3cfaecef)
+
+![NUMADesign1](https://github.com/sachindamle/Resources/assets/2812896/8dd53bcf-447e-4ea5-963f-f09ead8b56bd)
+
+![NUMADesign2](https://github.com/sachindamle/Resources/assets/2812896/fdddcd44-2fc3-4049-9d0a-7bfffffb6f00)
+
+
