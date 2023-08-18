@@ -27,4 +27,10 @@ There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBu
 
 ![NUMADesign2](https://github.com/sachindamle/Resources/assets/2812896/fdddcd44-2fc3-4049-9d0a-7bfffffb6f00)
 
+![VirtualMemMgmt](https://github.com/sachindamle/Resources/assets/2812896/652dcc88-2563-4be3-8781-1916e2977886)
+
+![VirtualMemMgmtDescription](https://github.com/sachindamle/Resources/assets/2812896/2150e420-1b59-4cde-93ea-7971f376217c)
+
+![TLBShutdown](https://github.com/sachindamle/Resources/assets/2812896/adf1c97d-efcd-44e1-a345-6b9a729fe9f2)
+
 
