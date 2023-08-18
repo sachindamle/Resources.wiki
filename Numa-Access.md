@@ -20,3 +20,5 @@ There is nice talk in CPPNow about [NUMA](https://www.youtube.com/watch?v=f0ZKBu
 ![practicalmembandwidthnuma](https://github.com/sachindamle/Resources/assets/2812896/16b8d450-73b8-4378-86d6-7c8dbe122fa9)
 
 ![weird](https://github.com/sachindamle/Resources/assets/2812896/502067f9-da52-4865-b665-0a9091cdf744)
+
+![FindIfNUMAProblems](https://github.com/sachindamle/Resources/assets/2812896/786fc596-7d98-472e-a8b3-b56d3cfaecef)
